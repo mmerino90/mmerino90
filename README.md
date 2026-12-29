@@ -20,7 +20,7 @@ CS & AI student at **IE University**, Madrid · into **quant finance** and **ML 
 
 | | |
 |:--|:--|
-| 🎲 **[mc-option-pricing](https://github.com/mmerino90/mc-option-pricing)** | Monte Carlo option pricer, C++ core · **1,800×** variance reduction |
+| 🎲 **[mc-option-pricing](https://github.com/mmerino90/mc-option-pricing)** | Monte Carlo option pricer, C++ core · **1,750×** variance reduction |
 | 📈 **[vol-forecasting](https://github.com/mmerino90/vol-forecasting)** | Does ML beat GARCH? Mostly no, and here's the p-value |
 | ⚽ **[laliga_predictor](https://github.com/mmerino90/laliga_predictor)** | XGBoost vs the bookmakers · **52.2%** vs their 53.0% |
 | 📄 **[StatExtract-Classifier](https://github.com/mmerino90/StatExtract-Classifier)** | OCR → SVM → NER pipeline for documents |
